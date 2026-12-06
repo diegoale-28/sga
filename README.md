@@ -117,4 +117,6 @@ Los datos se guardan en `datos/sistema.txt`, un archivo de texto con cabecera de
 
 ---
 
-Proyecto académico de **Ingeniería en Sistemas**.
+Proyecto final del primer año de **Ingeniería en Sistemas e Informática**.
+
+Contacto: **aviladiego2810@gmail.com**
