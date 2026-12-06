@@ -11,3 +11,4 @@ datos/
 .vscode/
 .idea/
 *.swp
+build.log
