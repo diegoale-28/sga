@@ -1,11 +1,11 @@
-# Binarios y objetos
+﻿# Binarios y objetos
 *.exe
 *.o
 *.obj
 recursos/*.res
 
 # Datos del usuario
-datos/
+/datos/
 
 # Editores
 .vscode/
