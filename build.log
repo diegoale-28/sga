@@ -1,0 +1,11 @@
+In file included from main.c:40:
+src/plan_evaluacion/plan.h: In function 'pedirEvaluacion':
+src/plan_evaluacion/plan.h:43:23: warning: '%d' directive writing between 1 and 10 bytes into a region of size 4 [-Wformat-overflow=]
+   43 |         sprintf(pct, "%d", ev->pct);
+      |                       ^~
+src/plan_evaluacion/plan.h:43:22: note: directive argument in the range [1, 2147483647]
+   43 |         sprintf(pct, "%d", ev->pct);
+      |                      ^~~~
+src/plan_evaluacion/plan.h:43:9: note: 'sprintf' output between 2 and 11 bytes into a destination of size 4
+   43 |         sprintf(pct, "%d", ev->pct);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~

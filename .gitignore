@@ -1,0 +1,13 @@
+# Binarios y objetos
+*.exe
+*.o
+*.obj
+recursos/*.res
+
+# Datos del usuario
+datos/
+
+# Editores
+.vscode/
+.idea/
+*.swp
